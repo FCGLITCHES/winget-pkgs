@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+
+PackageIdentifier: FCGLITCHES.GetVideosLocally
+PackageVersion: 3.2.14
+PackageLocale: en-US
+Publisher: FCGLITCHES
+PublisherUrl: https://github.com/FCGLITCHES
+PublisherSupportUrl: https://www.reddit.com/r/GetVideosLocally/
+PrivacyUrl: https://getvideoslocally.com/privacy
+Author: FCGLITCHES
+PackageName: GetVideosLocally
+PackageUrl: https://getvideoslocally.com
+License: MIT
+LicenseUrl: https://github.com/FCGLITCHES/GetVideosLocally/blob/main/LICENSE
+Copyright: Copyright (c) 2024-2026 FCGLITCHES
+ShortDescription: Polished, free video downloader for Windows that keeps itself up to date.
+Description: |-
+  GetVideosLocally saves videos and audio from YouTube and 1,000+ other sites straight to your PC, up to 8K when the source offers it.
+  Choose MP4, MKV, WEBM or MOV, or audio as FLAC, WAV, MP3 320k or OPUS, with SRT or VTT subtitles.
+  It has a queue with pause and resume, scheduled downloads, whole playlists saved into numbered folders, and a searchable download history.
+  yt-dlp and FFmpeg are built in and update themselves in the background, and the app updates itself with one click.
+  No ads, no account and no paid tier. The interface comes in 41 languages.
+Moniker: getvideoslocally
+Tags:
+- downloader
+- ffmpeg
+- flac
+- mp3
+- playlist
+- video-downloader
+- youtube
+- youtube-downloader
+- yt-dlp
+- yt-dlp-gui
+ReleaseNotes: |-
+  - Dropdown lists are now drawn in the app's own style, with rounded corners.
+  - Sorting by size uses the real file size, and playlists stay in order.
+  - Text is easier to read in every language, plus performance and quality fixes.
+ReleaseNotesUrl: https://github.com/FCGLITCHES/GetVideosLocally/releases/tag/v3.2.14
+Documentations:
+- DocumentLabel: Guides
+  DocumentUrl: https://getvideoslocally.com/blog
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0
